@@ -20,6 +20,6 @@ You can contact me via the contact form at https://eightwone.com/contact.
 - [michelderooij closed an issue in Connect-Office365Services](https://github.com/michelderooij/Connect-Office365Services/issues/18)
 - [michelderooij released v4.0.12 at michelderooij/Connect-Office365Services](https://github.com/michelderooij/Connect-Office365Services/releases/tag/v4.0.12)
 - [michelderooij commented on an issue in Connect-Office365Services](https://github.com/michelderooij/Connect-Office365Services/issues/18#issuecomment-7229162207)
-- [michelderooij pushed Connect-Office365Services](https://github.com/michelderooij/Connect-Office365Services/compare/aaadbb6ee4...3379d75271)
 - [michelderooij released v4.0.11 at michelderooij/Connect-Office365Services](https://github.com/michelderooij/Connect-Office365Services/releases/tag/v4.0.11)
+- [michelderooij pushed Connect-Office365Services](https://github.com/michelderooij/Connect-Office365Services/compare/f201fc0390...aaadbb6ee4)
 <!-- LATESTACTIVITY:END -->
