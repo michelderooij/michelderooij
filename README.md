@@ -17,9 +17,9 @@ You can contact me via the contact form at https://eightwone.com/contact.
 
 ## Recent activities
 <!-- LATESTACTIVITY:START -->
+- [Security Update Exchange SE &lpar;Dec2026&rpar;](https://eightwone.com/2026/12/08/security-update-exchange-se-dec2026/)
 - [Exchange 0-day: CVE-2026-145693](https://eightwone.com/2026/12/07/exchange-server-cve-2026-145693/)
 - [michelderooij closed an issue in Connect-Office365Services](https://github.com/michelderooij/Connect-Office365Services/issues/18)
 - [michelderooij released v4.0.12 at michelderooij/Connect-Office365Services](https://github.com/michelderooij/Connect-Office365Services/releases/tag/v4.0.12)
 - [michelderooij commented on an issue in Connect-Office365Services](https://github.com/michelderooij/Connect-Office365Services/issues/18#issuecomment-7229162207)
-- [michelderooij released v4.0.11 at michelderooij/Connect-Office365Services](https://github.com/michelderooij/Connect-Office365Services/releases/tag/v4.0.11)
 <!-- LATESTACTIVITY:END -->
