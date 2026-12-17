@@ -17,9 +17,9 @@ You can contact me via the contact form at https://eightwone.com/contact.
 
 ## Recent activities
 <!-- LATESTACTIVITY:START -->
+- [michelderooij released v4.31.0 at michelderooij/Install-Exchange15](https://github.com/michelderooij/Install-Exchange15/releases/tag/v4.31.0)
 - [Exchange SE CU1](https://eightwone.com/2026/12/10/exchange-se-cu1/)
 - [michelderooij released v1.0.3.0 at michelderooij/EDCA](https://github.com/michelderooij/EDCA/releases/tag/v1.0.3.0)
 - [Security Update Exchange SE &lpar;Dec2026&rpar;](https://eightwone.com/2026/12/08/security-update-exchange-se-dec2026/)
 - [Exchange 0-day: CVE-2026-145693](https://eightwone.com/2026/12/07/exchange-server-cve-2026-145693/)
-- [michelderooij closed an issue in Connect-Office365Services](https://github.com/michelderooij/Connect-Office365Services/issues/18)
 <!-- LATESTACTIVITY:END -->
