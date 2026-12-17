@@ -46,7 +46,7 @@ jobs:
           } while ($pageData.Count -eq $pageSize)
 
           $rows = $allRepos |
-              Where-Object { -not $_.fork } |
+              Where-Object { -not $_.fork -and $_.name -notin @('mta-sts', 'mta-sts2') } |
               Sort-Object name |
               ForEach-Object {
                   $repoName = $_.name
