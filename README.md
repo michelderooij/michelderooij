@@ -18,8 +18,8 @@ You can contact me via the contact form at https://eightwone.com/contact.
 ## Recent activities
 <!-- LATESTACTIVITY:START -->
 - [michelderooij released v1.0.4.1 at michelderooij/EDCA](https://github.com/michelderooij/EDCA/releases/tag/v1.0.4.1)
+- [michelderooij pushed EDCA](https://github.com/michelderooij/EDCA/compare/2d33fce891...d0799883bf)
 - [michelderooij released v1.0.4.0 at michelderooij/EDCA](https://github.com/michelderooij/EDCA/releases/tag/v1.0.4.0)
-- [michelderooij pushed EDCA](https://github.com/michelderooij/EDCA/compare/df647e432c...2d33fce891)
 - [michelderooij pushed michelderooij](https://github.com/michelderooij/michelderooij/compare/5a833e9d50...d1023955c6)
 - [michelderooij released v4.31.0 at michelderooij/Install-Exchange15](https://github.com/michelderooij/Install-Exchange15/releases/tag/v4.31.0)
 <!-- LATESTACTIVITY:END -->
